@@ -11,78 +11,55 @@
         href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=New+Rocker&family=Oswald:wght@200..700&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Righteous&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="shortcut icon" href="favIcon.jpeg" type="image/x-icon">
+    <link rel="shortcut icon" href="https://i.pinimg.com/1200x/02/23/8b/02238b619ce4f8e79d7403908d970b19.jpg" type="image/x-icon">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
 </head>
 
 <body>
     <main>
+        <!-- NAVBAR -->
         <nav>
-            <h1>KANBAN</h1>
-            <p>Add new task <i class="ri-add-large-line"></i></p>
+            <h1>KANBAN Retro</h1>
+            <p id="newTask-btn">NEW TASK <i class="ri-add-large-line"></i></p>
         </nav>
+
+        <!-- SECTION -->
         <section>
-            <div class="task-col">
+            <!-- TODO COLUMN -->
+            <div id="todo" class="task-col">
+                <div class="task newTask">
+                    <div class="text">
+                    <input id="title-input" class="input" type="text" placeholder="Topic?">
+                    <textarea id="des-input" class="input" placeholder="Description..."></textarea>
+                    </div>
+                    <div class="btn-wrapper">
+                        <p id="cancel-btn" class="btn">Cancel</p>
+                        <p id="add-btn" class="btn">Add Task</p>
+                    </div>
+                </div>
                 <div class="heading">
-                    <p style="color: blue;">To Do</p>
-                    <p>Count: 3</p>
-                </div>
-                <div class="task" draggable="true">
-                    <div class="text">
-                        <h1>Task 1</h1>
-                        <p>Description for task 1</p>
-                    </div>
-                    <p class="delete">Delete <i class="ri-subtract-line"></i></p>
-                </div>
-                <div class="task" draggable="true">
-                    <div class="text">
-                        <h1>Task 2</h1>
-                        <p>Description for task 2</p>
-                    </div>
-                    <p class="delete">Delete <i class="ri-subtract-line"></i></p>
-                </div>
-                <div class="task" draggable="true">
-                    <div class="text">
-                        <h1>Task 3</h1>
-                        <p>Description for task 3</p>
-                    </div>
-                    <p class="delete">Delete <i class="ri-subtract-line"></i></p>
+                    <p style="color: #3A6EA5">To Do</p>
+                    <p class="count"></p>
                 </div>
             </div>
-            <div class="task-col">
+
+            <!-- PROGRESS COLUMN -->
+            <div id="progress" class="task-col">
                 <div class="heading">
                     <p style="color: rgb(205 150 0)">In Progress</p>
-                    <p>Count: 1</p>
-                </div>
-                <div class="task" draggable="true">
-                    <div class="text">
-                        <h1>Task 1</h1>
-                        <p>Description for task 1</p>
-                    </div>
-                    <p class="delete">Delete <i class="ri-subtract-line"></i></p>
+                    <p class="count"></p>
                 </div>
             </div>
-            <div class="task-col">
+
+            <!-- FINISHED COLUMN -->
+            <div id="finished" class="task-col">
                 <div class="heading">
-                    <p style="color: green;">Finished</p>
-                    <p>Count: 2</p>
-                </div>
-                <div class="task" draggable="true">
-                    <div class="text">
-                        <h1>Task 1</h1>
-                        <p>Description for task 1</p>
-                    </div>
-                    <p class="delete">Delete <i class="ri-subtract-line"></i></p>
-                </div>
-                <div class="task" draggable="true">
-                    <div class="text">
-                        <h1>Task 2</h1>
-                        <p>Description for task 2</p>
-                    </div>
-                    <p class="delete">Delete <i class="ri-subtract-line"></i></p>
+                    <p style="color: #5aae00">Finished</p>
+                    <p class="count"></p>
                 </div>
             </div>
         </section>
+
     </main>
     <script src="script.js"></script>
 </body>
